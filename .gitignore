@@ -43,6 +43,9 @@ yarn-error.log*
 frontend/dist/
 frontend/build/
 
+# Local only — do not push
+RESUME_CONTENT.md
+
 # OS
 .DS_Store
 Thumbs.db
